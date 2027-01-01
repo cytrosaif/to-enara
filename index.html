@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14251d">
+
+    <title>A Christmas Night for You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="experience">
+
+        <div class="background"></div>
+        <div class="background-shade"></div>
+        <div class="grain"></div>
+
+        <header class="site-header">
+            <div class="header-mark">S <span>&</span> E</div>
+            <p>A CHRISTMAS GIFT · 2026 — 2027</p>
+        </header>
+
+        <section class="hero">
+
+            <p class="eyebrow">A LITTLE WORLD, MADE FOR YOU</p>
+
+            <h1>A Christmas Night<br>for You</h1>
+
+            <div class="gold-divider">
+                <span></span>
+                <span class="divider-star">✦</span>
+                <span></span>
+            </div>
+
+            <p class="hero-subtitle">
+                To Enara, with all my love.
+            </p>
+
+            <p class="hero-instruction">
+                Three little gifts, each holding a piece of my heart.
+            </p>
+
+            <div class="gifts">
+
+                <button class="gift-card" data-gift="beginning">
+                    <span class="gift-number">I</span>
+                    <span class="gift-box gift-one">
+                        <span class="gift-lid"></span>
+                        <span class="gift-ribbon"></span>
+                        <span class="gift-bow"></span>
+                    </span>
+                    <span class="gift-title">The Beginning</span>
+                    <span class="gift-caption">A letter to close the year</span>
+                </button>
+
+                <button class="gift-card" data-gift="father">
+                    <span class="gift-number">II</span>
+                    <span class="gift-box gift-two">
+                        <span class="gift-lid"></span>
+                        <span class="gift-ribbon"></span>
+                        <span class="gift-bow"></span>
+                    </span>
+                    <span class="gift-title">A Father's Heart</span>
+                    <span class="gift-caption">A father's words to his daughter</span>
+                </button>
+
+                <button class="gift-card" data-gift="beloved">
+                    <span class="gift-number">III</span>
+                    <span class="gift-box gift-three">
+                        <span class="gift-lid"></span>
+                        <span class="gift-ribbon"></span>
+                        <span class="gift-bow"></span>
+                    </span>
+                    <span class="gift-title">My Beloved</span>
+                    <span class="gift-caption">A letter from my heart</span>
+                </button>
+
+            </div>
+
+            <p class="hero-footer">
+                MADE WITH LOVE, BY SAIF
+            </p>
+
+        </section>
+
+        <div class="letter-modal" id="letterModal" aria-hidden="true">
+
+            <div class="modal-backdrop" data-close></div>
+
+            <article class="letter-panel" role="dialog" aria-modal="true">
+
+                <button class="modal-close" data-close aria-label="Close letter">
+                    &times;
+                </button>
+
+                <p class="letter-label">A LETTER FROM THE HEART</p>
+
+                <h2 id="letterTitle">My Letter</h2>
+
+                <div class="letter-divider">✦</div>
+
+                <div class="letter-content" id="letterContent"></div>
+
+                <p class="letter-signature">With love, Saif</p>
+
+            </article>
+
+        </div>
+
+        <div class="snow-container" aria-hidden="true"></div>
+        <!-- Romantic Music Player -->
+
+<div class="music-player">
+    <audio id="backgroundMusic" loop preload="none">
+        <source src="assets/audio/canon-in-d.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicToggle" class="music-toggle" aria-label="Play music">
+        <span id="musicIcon">♫</span>
+        <span id="musicLabel">Play our music</span>
+    </button>
+</div>
+        <!-- Our Memories Gallery -->
+
+<section class="memories-section" id="memories">
+
+    <div class="memories-heading">
+        <span class="section-ornament">✦</span>
+        <h2>Our Memories</h2>
+        <p>A little collection of moments that mean everything.</p>
+    </div>
+
+    <div class="memories-grid">
+
+        <button class="memory-item" data-memory="0" aria-label="Open memory 1">
+            <img src="assets/images/memories/1000452678.jpg" alt="Our memory 1">
+        </button>
+
+        <button class="memory-item" data-memory="1" aria-label="Open memory 2">
+            <img src="assets/images/memories/1000452679.jpg" alt="Our memory 2">
+        </button>
+
+        <button class="memory-item" data-memory="2" aria-label="Open memory 3">
+            <img src="assets/images/memories/1000452680.jpg" alt="Our memory 3">
+        </button>
+
+        <button class="memory-item" data-memory="3" aria-label="Open memory 4">
+            <img src="assets/images/memories/1000452681.jpg" alt="Our memory 4">
+        </button>
+
+        <button class="memory-item" data-memory="4" aria-label="Open memory 5">
+            <img src="assets/images/memories/1000452684.jpg" alt="Our memory 5">
+        </button>
+
+        <button class="memory-item" data-memory="5" aria-label="Open memory 6">
+            <img src="assets/images/memories/1000452685.jpg" alt="Our memory 6">
+        </button>
+
+        <button class="memory-item" data-memory="6" aria-label="Open memory 7">
+            <img src="assets/images/memories/1000452686.jpg" alt="Our memory 7">
+        </button>
+
+        <button class="memory-item" data-memory="7" aria-label="Open memory 8">
+            <img src="assets/images/memories/1000452687.jpg" alt="Our memory 8">
+        </button>
+
+        <button class="memory-item" data-memory="8" aria-label="Open memory 9">
+            <img src="assets/images/memories/1000452688.jpg" alt="Our memory 9">
+        </button>
+
+        <button class="memory-item" data-memory="9" aria-label="Open memory 10">
+            <img src="assets/images/memories/1000452697.jpg" alt="Our memory 10">
+        </button>
+
+    </div>
+
+    <!-- Cinematic Image Viewer -->
+
+    <div class="memory-viewer" id="memoryViewer" aria-hidden="true">
+
+        <button class="viewer-close" id="viewerClose" aria-label="Close">×</button>
+
+        <button class="viewer-prev" id="viewerPrev" aria-label="Previous image">‹</button>
+
+        <div class="viewer-content">
+            <img id="viewerImage" src="" alt="Our memory">
+            <p id="viewerCounter"></p>
+        </div>
+
+        <button class="viewer-next" id="viewerNext" aria-label="Next image">›</button>
+
+    </div>
+
+    <div class="memories-ending">
+        <span>✦</span>
+        <p>Happy new year with you my dear</p>
+        <span>✦</span>
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="js/main.js"></script>
+
+
+    </body>
+</html>
