@@ -43,7 +43,7 @@ button {
     position: fixed;
     inset: 0;
     z-index: -3;
-    background: url("../assets/images/background/christmas-room.png") center center / cover no-repeat;
+    background: url("../assets/images/background/christmas-room.jpg") center center / cover no-repeat;
     transform: scale(1.025);
 }
 
